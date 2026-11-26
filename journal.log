@@ -1,0 +1,24 @@
+[2026-11-26 02:40:17.790560] Début du traitement batch.
+[2026-11-26 02:40:17.790785] Erreur d'ouverture : [Errno 2] No such file or directory: 'operations.csv'
+[2026-11-26 02:42:23.582087] Début du traitement batch.
+[2026-11-26 02:42:23.582336] Erreur d'ouverture : [Errno 2] No such file or directory: 'operations.csv'
+[2026-11-26 02:42:53.208541] Début du traitement batch.
+[2026-11-26 02:42:53.209080] Début de l'opération : calculer_total
+[2026-11-26 02:42:53.209292] Fin de l'opération : calculer_total
+[2026-11-26 02:42:53.209337] Début de l'opération : convertir_texte
+[2026-11-26 02:42:53.209699] Fin de l'opération : convertir_texte
+[2026-11-26 02:42:53.209817] Début de l'opération : verifier_donnees
+[2026-11-26 02:42:53.212331] Fin de l'opération : verifier_donnees
+[2026-11-26 02:42:53.212370] Début de l'opération : generer_rapport
+[2026-11-26 02:42:53.212544] Fin de l'opération : generer_rapport
+[2026-11-26 02:42:53.212618] Traitement batch terminé avec succès.
+[2026-11-26 02:43:00.269589] Début du traitement batch.
+[2026-11-26 02:43:00.270164] Début de l'opération : calculer_total
+[2026-11-26 02:43:00.270297] Fin de l'opération : calculer_total
+[2026-11-26 02:43:00.270349] Début de l'opération : convertir_texte
+[2026-11-26 02:43:00.270481] Fin de l'opération : convertir_texte
+[2026-11-26 02:43:00.270519] Début de l'opération : verifier_donnees
+[2026-11-26 02:43:00.270596] Fin de l'opération : verifier_donnees
+[2026-11-26 02:43:00.270625] Début de l'opération : generer_rapport
+[2026-11-26 02:43:00.270707] Fin de l'opération : generer_rapport
+[2026-11-26 02:43:00.270752] Traitement batch terminé avec succès.
